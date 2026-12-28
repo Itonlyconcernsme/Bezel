@@ -8,7 +8,8 @@ Turn raw screenshots into polished visuals in seconds — zero uploads, zero wat
 
 [**Live Demo**](https://CANLI_LINK.vercel.app) · [**Report Bug**](https://github.com/KULLANICI_ADIN/bezel/issues) · [**Request Feature**](https://github.com/KULLANICI_ADIN/bezel/issues)
 
-![Bezel Studio Preview](./docs/preview.png)
+![Bezel Studio Preview](<img width="2096" height="1460" alt="image" src="https://github.com/user-attachments/assets/7adb0d5c-8c1e-4e14-b488-155b7fddb594" />
+)
 
 </div>
 
