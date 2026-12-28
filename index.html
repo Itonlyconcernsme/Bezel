@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bezel — Screenshot Presentation Studio</title>
+    <meta
+      name="description"
+      content="Bezel is a fast, minimalist, 100% client-side dark screenshot presentation studio. Frame, blur/redact, add macOS or browser chrome, and export crisp high-DPI PNG, WebP, or JPEG visuals directly in your browser."
+    />
+    <meta name="theme-color" content="#09090b" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Bezel" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Bezel" />
+    <meta property="og:title" content="Bezel — Minimalist Screenshot Presentation Studio" />
+    <meta
+      property="og:description"
+      content="Turn raw screenshots into Apple & Raycast-grade presentations in seconds. Pure HTML5 Canvas 2D, smart inset, redact/blur, offline PWA, 100% private."
+    />
+    <meta property="og:image" content="/icon-512.png" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Bezel — Minimalist Screenshot Presentation Studio" />
+    <meta
+      name="twitter:description"
+      content="Minimalist, 100% client-side screenshot studio with curated backgrounds, smart inset, redact/blur, and 4K-safe high-DPI exports."
+    />
+    <meta name="twitter:image" content="/icon-512.png" />
+
+    <!-- Icons & PWA Manifest -->
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/icon-192.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&subset=latin-ext&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#09090b] text-zinc-100 antialiased selection:bg-white/20 selection:text-white overflow-hidden">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
